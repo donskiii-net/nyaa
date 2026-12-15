@@ -1,6 +1,6 @@
 <!-- ========== LATVERIAN SOVEREIGN HEADER ========== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:070A09,50:14532D,100:16A34A&height=200&section=header&text=VICTOR%20PUNLA&fontSize=42&fontColor=E2E8F0&animation=fadeIn&fontAlignY=40&desc=SOVEREIGN%20ARCHIVE%20//%20CASTLE%20DOOM%20MAINFRAME&descAlignY=62&descSize=14"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:070A09,50:14532D,100:16A34A&height=200&section=header&text=VICTOR%20ANDRES%20PUNLA&fontSize=38&fontColor=E2E8F0&animation=fadeIn&fontAlignY=40&desc=SOVEREIGN%20ARCHIVE%20//%20CASTLE%20DOOM%20MAINFRAME&descAlignY=62&descSize=14"/>
 
   <a href="https://github.com/donskii-net">
     <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=18&duration=3200&pause=1000&color=22C55E&center=true&vCenter=true&width=680&lines=SCIENCE+AND+LOGIC+UNDER+ONE+WILL.;BSIT+STUDENT+%7C+JAVA+ARCHITECT+%7C+MEDTECH+ASPIRANT.;WELCOME+TO+THE+LATVERIAN+REPOSITORY."/>
@@ -22,7 +22,7 @@
 <table align="center">
   <tr>
     <td width="65%">
-      <b>SOVEREIGN IDENTITY:</b> Victor Punla (<code>@donskii-net</code>)<br/>
+      <b>IDENTITY:</b> Victor Andres Antonio Luciano D. Punla (<code>@donskii-net</code>)<br/>
       <b>DISCIPLINE:</b> Bachelor of Science in Information Technology (BSIT)<br/>
       <b>DUAL PURSUIT:</b> Software Logic (Java) &amp; Healthcare / Medical Laboratory Diagnostics<br/>
       <b>CURRENT DIRECTIVES:</b>
@@ -103,13 +103,10 @@ Select an archive entry below to inspect the compiled Java source code and execu
 ## 👁️ `IV.` CASTLE DOOM TELEMETRY
 
 <div align="center">
-  <a href="https://github.com/donskii-net/nyaa">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=donskii-net&repo=nyaa&theme=dark&hide_border=true&bg_color=070A09&title_color=22C55E&icon_color=22C55E&text_color=E2E8F0"/>
-  </a>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=donskii-net&show_icons=true&hide_border=true&bg_color=070A09&title_color=22C55E&icon_color=22C55E&text_color=E2E8F0"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=donskii-net&layout=compact&hide_border=true&bg_color=070A09&title_color=22C55E&text_color=E2E8F0"/>
   <br/><br/>
-  <img src="https://img.shields.io/github/repo-size/donskii-net/nyaa?style=for-the-badge&color=16A34A&label=VAULT+SIZE&labelColor=070A09"/>
-  <img src="https://img.shields.io/github/last-commit/donskii-net/nyaa?style=for-the-badge&color=22C55E&label=LAST+DEPLOYMENT&labelColor=070A09"/>
-  <img src="https://img.shields.io/github/languages/top/donskii-net/nyaa?style=for-the-badge&color=15803D&label=PRIMARY+CODE&labelColor=070A09"/>
+  <img src="https://streak-stats.demolab.com?user=donskii-net&theme=dark&hide_border=true&background=070A09&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" width="88%"/>
 </div>
 
 ---
