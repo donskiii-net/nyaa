@@ -1,118 +1,120 @@
-<!-- ========== HEADER ========== -->
+<!-- ========== LATVERIAN SOVEREIGN HEADER ========== -->
 <div align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Profile Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:070A09,50:14532D,100:16A34A&height=200&section=header&text=VICTOR%20ANDRES%20PUNLA&fontSize=38&fontColor=E2E8F0&animation=fadeIn&fontAlignY=40&desc=SOVEREIGN%20ARCHIVE%20//%20CASTLE%20DOOM%20MAINFRAME&descAlignY=62&descSize=14"/>
+
   <a href="https://github.com/donskii-net">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=HELLO!+I'M+VICTOR+ANDRES+PUNLA.;BSIT+STUDENT+%7C+JAVA+DEVELOPER.;EXPLORING+TECH+%26+MEDICAL+SCIENCES."/>
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=18&duration=3200&pause=1000&color=22C55E&center=true&vCenter=true&width=680&lines=SCIENCE+AND+LOGIC+UNDER+ONE+WILL.;BSIT+STUDENT+%7C+JAVA+ARCHITECT+%7C+MEDTECH+ASPIRANT.;WELCOME+TO+THE+LATVERIAN+REPOSITORY."/>
   </a>
   <br/>
 
-  ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-  ![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+  ![Sovereign](https://img.shields.io/badge/REALM-LATVERIA_TECH-14532D?style=for-the-badge&logo=shield&logoColor=22C55E)
+  ![Java](https://img.shields.io/badge/ARSENAL-JAVA-070A09?style=for-the-badge&logo=openjdk&logoColor=22C55E)
+  ![Status](https://img.shields.io/badge/DIRECTIVE-ACTIVE-16A34A?style=for-the-badge&logo=target&logoColor=070A09)
 </div>
 
 ---
-<!-- ========== ABOUT ME ========== -->
 
-## 🧬 01 / ABOUT ME
+<!-- ========== 01 / THE SOVEREIGN DOSSIER ========== -->
+## 🛡️ `I.` THE SOVEREIGN DOSSIER
 
-Hello! Welcome to my GitHub repository.
+> *"Beneath the iron mask lies relentless discipline—mastering both the precision of code and the science of life."*
 
-I'm **Victor Andres Antonio Luciano D. Punla**, a BSIT student currently learning Java programming and building my problem-solving skills through hands-on lab tasks and academic projects. 
-
-Outside of coding, I love keeping a good balance between staying active and enjoying life's simple pleasures—movie marathons, spontaneous plans, gaming with friends, and a cold glass of horchata.
-
-*CURRENT STATUS & INTERESTS*
-
-- 💻 Learning Java programming & object-oriented concepts
-- 🩺 Interested in **Healthcare, Medical Sciences & Laboratory Diagnostics**
-- 📚 Developing academic projects & improving problem-solving skills
-- 🥤 Always ordering horchata
-
----
-<!-- ========== TECH STACK ========== -->
-
-## ⚙️ 02 / MY TECH STACK
-<div align="center">
-
-### TOOLS & LANGUAGES
-<img src="https://skillicons.dev/icons?i=java,vscode,github,git&theme=dark" />
-<br/><br/>
-
-![Java](https://img.shields.io/badge/Java-Primary_Language-38BDF8?style=flat-square)
-![Git](https://img.shields.io/badge/Git-Version_Control-555555?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?style=flat-square)
-</div>
-
----
-<!-- ========== PROJECT GARAGE ========== -->
-
-## 📂 03 / LAB TASKS & JAVA PROJECTS
-
-Here are my programming activities and laboratory tasks:
-
-<table>
-<tr>
-<td width="25%">
-
-### 📌 01 — LABTASK 1
-**Matrix**
-
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask1.java)
-
-[View Source Code →](Java-Projects/LabTask1.java)
-</td>
-<td width="25%">
-
-### 📌 02 — LABTASK 2
-**3D Array**
-
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask2.java)
-
-[View Source Code →](Java-Projects/LabTask2.java)
-</td>
-<td width="25%">
-
-### 📌 03 — LABTASK 3
-**Student Grade Manager**
-
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask3.java)
-
-[View Source Code →](Java-Projects/LabTask3.java)
-</td>
-<td width="25%">
-
-### 📌 04 — LABTASK 4
-**Recursion Class**
-
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask4.java)
-
-[View Source Code →](Java-Projects/LabTask4.java)
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td width="65%">
+      <b>IDENTITY:</b> Victor Andres Antonio Luciano D. Punla (<code>@donskii-net</code>)<br/>
+      <b>DISCIPLINE:</b> Bachelor of Science in Information Technology (BSIT)<br/>
+      <b>DUAL PURSUIT:</b> Software Logic (Java) &amp; Healthcare / Medical Laboratory Diagnostics<br/>
+      <b>CURRENT DIRECTIVES:</b>
+      <ul>
+        <li>Forging clean, efficient Java programs &amp; algorithmic solutions</li>
+        <li>Bridging computational logic with medical &amp; diagnostic sciences</li>
+        <li>Off-duty protocol: Movie marathons, spontaneous expeditions, squad gaming, and iced horchata</li>
+      </ul>
+    </td>
+    <td width="35%" align="center">
+      <img src="https://img.shields.io/badge/ARMOR_CLASS-TITANIUM_V4-334155?style=for-the-badge"/><br/><br/>
+      <img src="https://img.shields.io/badge/CORE_ENERGY-ARCANE_JAVA-15803D?style=for-the-badge"/><br/><br/>
+      <img src="https://img.shields.io/badge/FUEL-HORCHATA_100%25-0F172A?style=for-the-badge"/>
+    </td>
+  </tr>
 </table>
 
 ---
-<!-- ========== GITHUB ANALYTICS ========== -->
 
-## 📊 04 / GITHUB ANALYTICS
+<!-- ========== 02 / THE ARMORY (TECH STACK) ========== -->
+## ⚔️ `II.` THE LATVERIAN ARMORY
+
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=donskii-net&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=donskii-net&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"/>
+  <img src="https://skillicons.dev/icons?i=java,vscode,github,git&theme=dark" />
   <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=donskii-net&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="90%"/>
+  <img src="https://img.shields.io/badge/Primary_Weapon-Java-16A34A?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Command_Console-VS_Code-334155?style=flat-square&logo=visualstudiocode&logoColor=22C55E"/>
+  <img src="https://img.shields.io/badge/Vault_Control-Git_%26_GitHub-070A09?style=flat-square&logo=github&logoColor=22C55E"/>
 </div>
 
 ---
-<!-- ========== FOOTER ========== -->
+
+<!-- ========== 03 / DOOMBOT LAB ARCHIVES ========== -->
+## 🧪 `III.` DOOMBOT LAB ARCHIVES
+
+Select an archive entry below to inspect the compiled Java source code and execution logs:
+
+<table>
+  <tr>
+    <th width="20%">ARCHIVE ID</th>
+    <th width="45%">EXPERIMENT / MODULE</th>
+    <th width="35%">ACCESS VAULT</th>
+  </tr>
+  <tr>
+    <td align="center"><b><code>[LAB-01]</code></b></td>
+    <td><b>Matrix Operations</b><br/><sub>2D array manipulation and grid traversal algorithms.</sub></td>
+    <td align="center">
+      <a href="LabTask.java"><img src="https://img.shields.io/badge/CODE-LabTask.java-16A34A?style=flat-square&logo=openjdk&logoColor=070A09"/></a><br/>
+      <a href="LabTask.java.png"><img src="https://img.shields.io/badge/PROOF-Output_Image-334155?style=flat-square"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><code>[LAB-02]</code></b></td>
+    <td><b>Student Grade Manager</b><br/><sub>Automated academic scoring and record processing system.</sub></td>
+    <td align="center">
+      <a href="StudentGradeMan1.java"><img src="https://img.shields.io/badge/CODE-StudentGradeMan1.java-16A34A?style=flat-square&logo=openjdk&logoColor=070A09"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><code>[LAB-03]</code></b></td>
+    <td><b>3D Array Architecture</b><br/><sub>Multi-dimensional data structures and nested loop control.</sub></td>
+    <td align="center">
+      <a href="Threedee.java"><img src="https://img.shields.io/badge/CODE-Threedee.java-16A34A?style=flat-square&logo=openjdk&logoColor=070A09"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><code>[LAB-04]</code></b></td>
+    <td><b>Recursion Protocol</b><br/><sub>Self-referential algorithms and base-case execution logic.</sub></td>
+    <td align="center">
+      <a href="RecursionClass.java"><img src="https://img.shields.io/badge/CODE-RecursionClass.java-16A34A?style=flat-square&logo=openjdk&logoColor=070A09"/></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- ========== 04 / CASTLE DOOM TELEMETRY ========== -->
+## 👁️ `IV.` CASTLE DOOM TELEMETRY
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=donskii-net&show_icons=true&hide_border=true&bg_color=070A09&title_color=22C55E&icon_color=22C55E&text_color=E2E8F0"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=donskii-net&layout=compact&hide_border=true&bg_color=070A09&title_color=22C55E&text_color=E2E8F0"/>
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=donskii-net&theme=dark&hide_border=true&background=070A09&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" width="88%"/>
+</div>
 
-  ### 🚀 CONTINUOUS LEARNING, ONE LINE OF CODE AT A TIME.
+---
 
-  *"Consistency and curiosity drive real progress."*
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0F172A,100:090909&height=120&section=footer" width="100%"/>
-
-  ![Profile Views](https://komarev.com/ghpvc/?username=donskii-net&style=for-the-badge&color=38BDF8&label=PROFILE+VISITORS)
+<!-- ========== SOVEREIGN FOOTER ========== -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=donskii-net&style=for-the-badge&color=16A34A&label=LATVERIA+VISITORS"/>
+  <br/><br/>
+  <b><i>"ALL CODE SERVES THE WILL OF PROGRESS."</i></b>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:16A34A,50:14532D,100:070A09&height=110&section=footer"/>
 </div>
