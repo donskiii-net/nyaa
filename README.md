@@ -1,104 +1,93 @@
-<!-- ========== RACING HEADER ========== -->
+<!-- ========== HEADER ========== -->
 <div align="center">
-<img src="assets/porschebanner.jpg" width="100%" alt="Automotive banner"/>
-<a href="https://github.com/mikaelamon">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=PRECISION.+PERFORMANCE.+PROGRESS.;WELCOME+TO+MY+PROGRAMMING+GARAGE.;BUILDING+SKILLS+ONE+PROJECT+AT+A+TIME."/>
-</a>
-<br/>
+  <img src="assets/banner.jpg" width="100%" alt="Profile Banner"/>
+  <a href="https://github.com/donskii-net">
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=HELLO!+I'M+VICTOR+ANDRES+PUNLA.;BSIT+STUDENT+%7C+JAVA+DEVELOPER.;EXPLORING+TECH+%26+MEDICAL+SCIENCES."/>
+  </a>
+  <br/>
 
-![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-
-![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+  ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+  ![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 </div>
 
 ---
 <!-- ========== ABOUT ME ========== -->
 
-## 🏎️ 01 / ABOUT THE DRIVER
+## 🧬 01 / ABOUT ME
 
-Hello! Welcome to Mikaela's garage.
+Hello! Welcome to my GitHub repository.
 
-I'm a student developer currently learning Java programming and improving my problem-solving skills through hands-on projects and programming activities.
+I'm **Victor Andres Antonio Luciano D. Punla**, a BSIT student currently learning Java programming and building my problem-solving skills through hands-on lab tasks and academic projects. 
 
-I believe that programming, just like motorsport, requires patience, precision, discipline, and continuous improvement.
+Outside of coding, I love keeping a good balance between staying active and enjoying life's simple pleasures—movie marathons, spontaneous plans, gaming with friends, and a cold glass of horchata.
 
-*CURRENT STATUS*
+*CURRENT STATUS & INTERESTS*
 
-- 🔧 Learning Java programming
-
-- 💻 Developing academic projects
-
-- 📚 Improving problem-solving skills
-
-- 🏁 Building my developer portfolio
-<br clear="right"/>
+- 💻 Learning Java programming & object-oriented concepts
+- 🩺 Interested in **Healthcare, Medical Sciences & Laboratory Diagnostics**
+- 📚 Developing academic projects & improving problem-solving skills
+- 🥤 Always ordering horchata
 
 ---
 <!-- ========== TECH STACK ========== -->
 
-## ⚙️ 02 / THE TECH GARAGE
+## ⚙️ 02 / MY TECH STACK
 <div align="center">
 
-### MY CURRENT TOOLS
+### TOOLS & LANGUAGES
 <img src="https://skillicons.dev/icons?i=java,vscode,github,git&theme=dark" />
 <br/><br/>
 
-![Java](https://img.shields.io/badge/Java-Primary_Language-E63946?style=flat-square)
-
+![Java](https://img.shields.io/badge/Java-Primary_Language-38BDF8?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-Version_Control-555555?style=flat-square)
-
 ![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?style=flat-square)
 </div>
 
 ---
 <!-- ========== PROJECT GARAGE ========== -->
 
-## 🔧 03 / THE PROJECT GARAGE
+## 📂 03 / LAB TASKS & JAVA PROJECTS
 
-Every project represents another lap toward improvement.
+Here are my programming activities and laboratory tasks:
+
 <table>
 <tr>
-<td width="20%">
+<td width="25%">
 
-### 🏁 01 — LABTASK 1
+### 📌 01 — LABTASK 1
+**Matrix**
 
-Matrix
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask1.java)
 
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask.java)
-
-[View Source Code →](Java-Projects/LabTask.java)
+[View Source Code →](Java-Projects/LabTask1.java)
 </td>
-<td width="20%">
+<td width="25%">
 
-### 🏁 02 — LABTASK 2
+### 📌 02 — LABTASK 2
+**3D Array**
 
-3d Array
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask2.java)
 
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/Threedee.java)
-
-[View Source Code →](Java-Projects/Threedee.java)
+[View Source Code →](Java-Projects/LabTask2.java)
 </td>
-<td width="20%">
+<td width="25%">
 
-### 🏁 03 — LABTASK 3
+### 📌 03 — LABTASK 3
+**Student Grade Manager**
 
-StudentGradeMan
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask3.java)
 
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_3_LINK)
-
-[View Source Code →](Java-Projects/StudentGrademan.java)
+[View Source Code →](Java-Projects/LabTask3.java)
 </td>
-<td width="20%">
+<td width="25%">
 
-### 🏁 04 — LABTASK 4
+### 📌 04 — LABTASK 4
+**Recursion Class**
 
-RecursionClass
+[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](Java-Projects/LabTask4.java)
 
-[![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](YOUR_PROJECT_4_LINK)
-
-[View Source Code →](Java-Projects/RecursionClass.java/Package1.java/App.java)
+[View Source Code →](Java-Projects/LabTask4.java)
 </td>
 </tr>
 </table>
@@ -106,28 +95,24 @@ RecursionClass
 ---
 <!-- ========== GITHUB ANALYTICS ========== -->
 
-## 📊 04 / PERFORMANCE ANALYTICS
+## 📊 04 / GITHUB ANALYTICS
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mikaelamon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mikaelamon&layout=compact&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF"/>
-<br/><br/>
-<img src="https://streak-stats.demolab.com?user=mikaelamon&theme=dark&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946" width="90%"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=donskii-net&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=donskii-net&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"/>
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=donskii-net&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="90%"/>
 </div>
 
 ---
-<!-- ========== AUTOMOTIVE QUOTE ========== -->
+<!-- ========== FOOTER ========== -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%"/>
 
-### 🏁 THE FINISH LINE IS NEVER THE END.
+  ### 🚀 CONTINUOUS LEARNING, ONE LINE OF CODE AT A TIME.
 
-"Great performance comes from continuous improvement."
+  *"Consistency and curiosity drive real progress."*
 
-*PRECISION. PERFORMANCE. PROGRESS.*
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:401010,100:090909&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0F172A,100:090909&height=120&section=footer" width="100%"/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=mikaelamon&style=for-the-badge&color=E63946&label=GARAGE+VISITORS)
+  ![Profile Views](https://komarev.com/ghpvc/?username=donskii-net&style=for-the-badge&color=38BDF8&label=PROFILE+VISITORS)
 </div>
-mikaelamon - Overview
-🏎. mikaelamon has 2 repositories available. Follow their code on GitHub.
- 
