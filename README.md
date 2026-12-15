@@ -24,3 +24,8 @@ developer:
     - "Movie Marathons & Spontaneous Outings"
     - "Gaming Sessions with Friends"
     - "Fuel: Iced Horchata"
+
+git add LabTask.java StudentGradeMan.java Threedee.java
+git commit -m "Added LabTask, StudentGradeMan, and Threedee Java files"
+git pull origin main --rebase
+git push origin main
